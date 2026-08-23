@@ -1,0 +1,6 @@
+{
+  "name": "Portal Desa Tlogowatu",
+  "description": "Website Resmi Desa Tlogowatu - Pusat Pertanian Alpukat & Peternakan Sapi Unggul",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
